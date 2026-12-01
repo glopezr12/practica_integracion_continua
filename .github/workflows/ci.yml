@@ -3,7 +3,7 @@ name: Flujo de Practica de IC.
 on: push
 
 jobs:
-  compilar:
+    compilar:
     runs-on: ubuntu-latest
 
     steps:
