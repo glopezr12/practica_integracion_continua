@@ -9,3 +9,6 @@ Para ejecutar el linter:
 
 Para ejecutar spotbugs:
 	lib/spotbugs-4.10.5/bin/spotbugs -textui compilados
+
+Para compilar los tests:
+	javac -d compilados/ -cp compilados:lib/junit-platform-console-standalone-1.14.3.jar fuentes/com/iescastelar/tests/*.java
